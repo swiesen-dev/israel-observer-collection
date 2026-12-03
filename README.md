@@ -1,8 +1,10 @@
-# Israel Observer Collection Register
+# Israel Observer Register of Featured Objects
 
-Open data for [Israel Observer](https://israelobserver.org/), an independent online museum of the Land of Israel.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24765474.svg)](https://doi.org/10.5281/zenodo.24765474)
 
-This CSV lists every object in the collection by its permanent catalog number (IO-0001 onward). Catalog numbers never change, so they can be cited. Each row links to a full exhibit page with the holding museum, image credit and the scholarly editions the page relies on.
+Open data for [Israel Observer](https://israelobserver.org/), an independent online museum of the Land of Israel curated by Shlomo Wiesen.
+
+This CSV is a register of the objects featured in the museum, listed by catalog number (IO-0001 onward; IO-0006 is not assigned). Israel Observer does not own or hold any of these objects: the originals are held by museums, libraries, archives, private collections and sites in Israel, Europe, the United States and the Middle East. The information is compiled from their published records and from scholarly literature. Each row links to an exhibit page that names the holding institution, credits the image and lists its sources.
 
 - 39 objects, from about 1360 BCE to 1979
 - Inscriptions, coins, scrolls, maps, mosaics and documents
@@ -31,8 +33,8 @@ The data in this repository is released under [CC BY 4.0](https://creativecommon
 
 ## Citation
 
-Wiesen, Shlomo. *Israel Observer Collection Register*. Israel Observer, 2026. https://israelobserver.org/collection-index/
+Wiesen, Shlomo. *Israel Observer Register of Featured Objects*. Israel Observer, 2026. Zenodo. https://doi.org/10.5281/zenodo.24765474
 
 ## Corrections
 
-Found an error? Use <https://israelobserver.org/report-an-error/> or email info@israelobserver.org.
+Compiled by an independent curator, not an academic specialist. Found an error? Use <https://israelobserver.org/report-an-error/> or email info@israelobserver.org.
